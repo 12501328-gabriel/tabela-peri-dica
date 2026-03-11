@@ -1,0 +1,96 @@
+table{border: solid;
+width: 100%;
+height: 100vh;}
+
+.borda{
+    width:5%;
+    height:8vh;
+    border: 2px solid black;
+    transition: 0.5s;
+}
+
+.borda:hover {
+    transform: scale(1.2);
+   
+}
+.nmetais{
+    background-color: rgb(84, 170, 84);
+}
+.MA{
+    background-color: rgb(248, 248, 79);
+}
+.MAT{
+    background-color: rgb(224, 171, 71);
+}
+.alogenios{
+    background-color: rgb(9, 129, 109);
+}
+.MT{
+    background-color:palevioletred;
+}
+.lantanideos{
+    background-color:rgb(150, 211, 230);
+}
+.actnidios{
+    background-color: rgb(231, 153, 166) 
+}
+.GN{
+    background-color: rgb(111, 163, 231);
+}
+.halogenios{
+    background-color: rgb(160, 205, 241);
+}
+.semimetais{
+    background-color: #148667;
+}
+.OM{
+    background-color: rgb(200, 214, 226);
+}
+.nmetaisq
+{
+    color:rgb(84, 170, 84);
+    font-size: large;
+}
+.MAq{
+    color: rgb(248, 248, 79);
+    font-size:large
+} 
+.MATq{
+    color: rgb(224, 171, 71);
+    font-size: large;
+
+}
+.alogeniosq{
+    color: rgb(9, 129, 109);
+    font-size: large;
+}
+.MTq{
+    color:palevioletred;
+    font-size: large ;
+}
+.lantanideosq{
+    color:rgb(150, 211, 230);
+    font-size: large;
+}
+.actnidiosq{
+    color: rgb(231, 153, 166);
+    font-size: large; 
+}
+.GNq{
+    color: rgb(111, 163, 231);
+    font-size: large;
+}
+.halogeniosq{
+    color: rgb(160, 205, 241);
+    font-size: large;
+}
+.semimetaisq{
+    color: #148667;
+    font-size: large;
+}
+.OMq{
+    color: rgb(200, 214, 226);
+    font-size: large;
+}
+
+
